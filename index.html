@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Revoluções Industriais — Linha do Tempo e Quiz</title>
+  <meta name="description" content="Um site sobre as Revoluções Industriais: causas, tecnologias, impactos e quiz interativo." />
+  <style>
+    :root{
+      --bg:#f7f3e9; --card:#fffaf1; --text:#2e2c24; --muted:#6d6a5f; --accent:#5a7d42; --accent-light:#a2c48a; --radius:14px; --maxw:1100px; --gap:22px;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased; padding:28px;
+      display:flex; align-items:flex-start; justify-content:center;
+    }
+    .wrap{width:100%; max-width:var(--maxw)}
+    header{display:flex; gap:16px; align-items:center; margin-bottom:18px}
+    .logo{width:64px; height:64px; border-radius:12px; background:linear-gradient(135deg,var(--accent),var(--accent-light)); display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    h1{margin:0;font-size:clamp(20px,3.2vw,32px); color:var(--accent)}
+    p.lead{margin:6px 0 0; color:var(--muted)}
+
+    nav{display:flex; gap:10px; margin:18px 0; flex-wrap:wrap}
+    nav a{padding:8px 12px; border-radius:12px; text-decoration:none; color:var(--bg); background:var(--accent); font-weight:600; transition:0.3s}
+    nav a:hover{background:var(--accent-light); color:var(--text)}
+
+    main{display:grid; grid-template-columns: 1fr 340px; gap:var(--gap); align-items:start}
+    @media (max-width:980px){main{grid-template-columns:1fr} .toc{order:2}}
+
+    .card{background:var(--card); border-radius:var(--radius); padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.08)}
+    h2{margin:8px 0 12px; color:var(--accent)}
+    h3{margin:6px 0}
+    ul{margin:6px 0 14px 18px; color:var(--muted)}
+
+    img{width:100%; border-radius:12px; margin:10px 0;}
+
+    .quiz{margin-top:28px}
+    .quiz-question{margin-bottom:16px}
+    .quiz-options label{display:block;margin:4px 0;padding:8px;border-radius:8px;background:var(--accent-light);cursor:pointer;color:#fff;transition:0.3s}
+    .quiz-options label:hover{background:var(--accent)}
+    .quiz-result{margin-top:12px; font-weight:700; color:var(--accent)}
+
+    .toc{position:sticky; top:28px}
+    .toc h3{color:var(--accent)}
+    .toc ul{list-style:none;padding:0;margin:0; display:flex; flex-direction:column; gap:8px}
+    .toc a{color:var(--accent); text-decoration:none; padding:8px;border-radius:10px; display:block; transition:0.3s}
+    .toc a:hover{background:var(--accent-light); color:#fff}
+
+    .footer{margin-top:22px; color:var(--muted); font-size:13px; text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">RI</div>
+      <div>
+        <h1>Revoluções Industriais</h1>
+        <p class="lead">Linha do tempo, principais invenções e quiz interativo!</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#introducao">Introdução</a>
+      <a href="#1a">1ª Revolução</a>
+      <a href="#2a">2ª Revolução</a>
+      <a href="#3a">3ª Revolução</a>
+      <a href="#4a">4ª Revolução</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+
+    <main>
+      <section>
+        <article class="card">
+          <h2 id="introducao">Introdução</h2>
+          <p>As Revoluções Industriais transformaram o modo de produzir, viver e trabalhar. Abaixo, você pode conhecer as principais fases e testar seu conhecimento no quiz!</p>
+          <img src="5.jpg" alt="Imagem ilustrando as revoluções industriais" />
+
+          <h2 id="1a">1ª Revolução Industrial</h2>
+          <p>A Primeira Revolução Industrial começou na Inglaterra por volta de 1760 e marcou a transição do trabalho manual para o uso de máquinas movidas a vapor. A invenção da máquina a vapor por James Watt revolucionou os meios de produção, principalmente na indústria têxtil, metalúrgica e nos transportes.</p>
+          <p>O surgimento das fábricas transformou profundamente a sociedade: houve o crescimento das cidades (urbanização), a ampliação do proletariado e novas formas de trabalho. O uso do carvão como fonte de energia também gerou grandes impactos ambientais.</p>
+          <p>Essa revolução foi o ponto de partida para o desenvolvimento econômico global, dando origem ao capitalismo industrial e às primeiras ferrovias, locomotivas e teares mecânicos.</p>          <img src="1.jpg" alt="Imagem da 1ª Revolução Industrial" />
+
+          <h2 id="2a">2ª Revolução Industrial</h2>
+          <p>A Segunda Revolução Industrial começou por volta de 1850 e foi marcada pelo uso de novas fontes de energia, como a eletricidade, o petróleo e o gás. Também foi o período da invenção do motor a combustão interna, do telégrafo, do telefone e do avião.</p>
+          <p>Foi nessa época que surgiram grandes indústrias e corporações, além da produção em massa e da linha de montagem — introduzida por Henry Ford na fabricação de automóveis. O aço substituiu o ferro como principal material de construção e a química começou a ter papel central na produção de tintas, remédios e fertilizantes.</p>
+          <p>As cidades se expandiram ainda mais, com novos transportes, iluminação elétrica e comunicação rápida. A industrialização se espalhou pela Europa, Estados Unidos e Japão, consolidando o mundo moderno.</p>
+          <img src="2.jpg" alt="Imagem da 2ª Revolução Industrial" />
+
+          <h2 id="3a">3ª Revolução Industrial</h2>
+          <p>A Terceira Revolução Industrial, também chamada de Revolução Técnico-Científica, começou no final da década de 1960. Foi marcada pela automação, pela eletrônica, pela informática e pelo desenvolvimento das telecomunicações.</p>
+          <p>Computadores, satélites e robôs começaram a transformar o modo de produção, tornando-o mais rápido e eficiente. Surgiram novas indústrias, como a de semicondutores e de tecnologia da informação, além do avanço da biotecnologia e da energia nuclear.</p>
+          <p>Essa revolução também trouxe desafios: o aumento do desemprego estrutural, a concentração de renda e os impactos ambientais das novas tecnologias. Ainda assim, ela permitiu uma globalização econômica sem precedentes e a popularização da internet.</p>          <img src="3.jpg" alt="Imagem da 3ª Revolução Industrial" />
+
+          <h2 id="4a">4ª Revolução Industrial</h2>
+          <p>A Quarta Revolução Industrial está em curso e é caracterizada pela integração entre o mundo físico e o digital. Ela combina inteligência artificial, internet das coisas (IoT), big data, robótica avançada, impressoras 3D e biotecnologia.</p>
+          <p>Empresas e fábricas estão cada vez mais conectadas, utilizando sensores e algoritmos para otimizar processos e reduzir custos. A personalização em massa e o trabalho remoto também são marcas dessa nova fase.</p>
+          <p>Os desafios atuais envolvem a substituição de empregos por máquinas inteligentes, a necessidade de requalificação profissional e questões éticas sobre o uso de dados e privacidade. Essa revolução promete mudar profundamente a economia e o cotidiano humano.</p>          <img src="4.jpg" alt="Imagem da 4ª Revolução Industrial" />
+</section>
+          <section class="quiz" id="quiz">
+            <h2>Quiz das Revoluções Industriais</h2>
+
+            <div class="quiz-question" data-answer="b">
+              <p>1. Qual invenção foi símbolo da 1ª Revolução Industrial?</p>
+              <div class="quiz-options">
+                <label><input type="radio" name="q1" value="a"> Computador</label>
+                <label><input type="radio" name="q1" value="b"> Máquina a vapor</label>
+                <label><input type="radio" name="q1" value="c"> Robô industrial</label>
+              </div>
+            </div>
+
+            <div class="quiz-question" data-answer="a">
+              <p>2. Em qual Revolução Industrial a eletricidade começou a ser usada nas fábricas?</p>
+              <div class="quiz-options">
+                <label><input type="radio" name="q2" value="a"> 2ª Revolução Industrial</label>
+                <label><input type="radio" name="q2" value="b"> 1ª Revolução Industrial</label>
+                <label><input type="radio" name="q2" value="c"> 4ª Revolução Industrial</label>
+              </div>
+            </div>
+
+            <div class="quiz-question" data-answer="c">
+              <p>3. Qual dessas tecnologias está ligada à 4ª Revolução Industrial?</p>
+              <div class="quiz-options">
+                <label><input type="radio" name="q3" value="a"> Tear mecânico</label>
+                <label><input type="radio" name="q3" value="b"> Telégrafo</label>
+                <label><input type="radio" name="q3" value="c"> Inteligência Artificial</label>
+              </div>
+            </div>
+
+            <button id="checkQuiz">Ver resultados</button>
+            <div class="quiz-result" id="quizResult"></div>
+          </section>
+
+        </article>
+
+        <div class="footer">
+         Feito com ❤️ - By B3linh4_P3rx1b35<br>
+          <strong>Fontes:</strong> Museu da História Industrial (UK), Khan Academy, Britannica Escola, Brasil Escola, Mundo Educação.
+        </div>
+      </section>
+
+      <aside class="toc card">
+        <div class="toc">
+          <h3>Seções</h3>
+          <ul>
+            <li><a href="#introducao">Introdução</a></li>
+            <li><a href="#1a">1ª Revolução</a></li>
+            <li><a href="#2a">2ª Revolução</a></li>
+            <li><a href="#3a">3ª Revolução</a></li>
+            <li><a href="#4a">4ª Revolução</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault(); const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    });
+
+    document.getElementById('checkQuiz').addEventListener('click', ()=>{
+      let correct = 0;
+      document.querySelectorAll('.quiz-question').forEach(q=>{
+        const answer = q.dataset.answer;
+        const selected = q.querySelector('input:checked');
+        if(selected && selected.value === answer){ correct++; }
+      });
+      document.getElementById('quizResult').textContent = `Você acertou ${correct}/3 perguntas!`;
+    });
+  </script>
+</body>
+</html>
